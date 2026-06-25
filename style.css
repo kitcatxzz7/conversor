@@ -1,0 +1,59 @@
+h1{
+color: rgb(6, 126, 88);
+font-size: 90px;
+font-family:'Imprint MT Shadow';
+}
+body{
+   text-align: center;
+    background-color: rgb(105, 173, 151);
+}
+select{
+    height: 48px;
+    width: 140px;
+    background-color: rgb(2, 104, 70);
+    color: aliceblue;
+    text-align: center;
+    border: none;
+    border-radius: 13px;
+    cursor: pointer;
+    font-size: 13px;
+    font-family:'Century Gothic';
+}
+
+input{
+    height: 45px;
+    width: 247px;
+    background-color: rgb(2, 104, 70);
+    color:aliceblue;
+    text-align: center;
+    border: none;
+    border-radius: 13px;
+    cursor: pointer;
+    font-family:'Century Gothic';
+}
+button{
+    height: 50px;
+    width: 120px;
+    background-color: rgb(6, 196, 132);
+    color:rgb(0, 0, 0);
+    text-align: center;
+    border: none;
+    border-radius: 13px;
+    cursor: pointer;
+    font-size: 18px;
+    font-family:'Elephant';
+}
+#geral{
+    background-color: rgb(154, 209, 188);
+    height: 400px;
+    border-radius: 50px;
+ 
+}
+::placeholder{
+    color: aliceblue;
+}
+#resultado{
+    color:rgb(24, 112, 83);
+    font-size: 20pt;
+    font-family:Elephant ;
+}
